@@ -1,0 +1,22 @@
+{
+  "partitions": [
+    {
+      "range": "118-120",
+      "points": [
+        {
+          "frequency": 119.6,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "range": "120-122",
+      "points": [
+        {
+          "frequency": 120.3,
+          "enabled": true
+        }
+      ]
+    }
+  ]
+}

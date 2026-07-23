@@ -1,0 +1,19 @@
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/.DS_Store
+
+# Runtime data
+**/logs/
+**/alarm_artifacts/
+**/iq_output/
+**/auto_multi_am_output/
+**/yamnet_normal_dataset/
+**/orangepi_runtime_tests/
+**/*.iq
+**/*.iq.part
+**/*.wav
+**/*.jsonl
+
+# Local packaged outputs
+**/.dist/
