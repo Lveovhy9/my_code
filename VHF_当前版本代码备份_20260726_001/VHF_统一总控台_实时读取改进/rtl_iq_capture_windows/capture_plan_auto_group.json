@@ -1,0 +1,34 @@
+{
+  "profiles": [
+    {
+      "name": "group_118.000M-120.000M",
+      "target_freqs": "119.600M",
+      "center_freq": "119.000M",
+      "sample_rate": "2.048M",
+      "duration": 5,
+      "interval": 1,
+      "gain": "30",
+      "tuner_bandwidth": "0"
+    },
+    {
+      "name": "group_120.000M-122.000M",
+      "target_freqs": "120.300M",
+      "center_freq": "121.000M",
+      "sample_rate": "2.048M",
+      "duration": 5,
+      "interval": 1,
+      "gain": "30",
+      "tuner_bandwidth": "0"
+    },
+    {
+      "name": "group_126.000M-128.000M",
+      "target_freqs": "126.000M, 126.350M",
+      "center_freq": "127.000M",
+      "sample_rate": "2.048M",
+      "duration": 5,
+      "interval": 1,
+      "gain": "30",
+      "tuner_bandwidth": "0"
+    }
+  ]
+}
