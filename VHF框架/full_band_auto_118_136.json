@@ -1,0 +1,114 @@
+{
+  "preset_name": "full_band_auto_118_136",
+  "description": "118-136 MHz full-band auto scan, 2 MHz per band",
+  "bands": [
+    {
+      "partition": 1,
+      "name": "Band 1",
+      "start_freq": 118.0,
+      "end_freq": 120.0,
+      "mode": "auto",
+      "monitor_points": [],
+      "total_time": 5.0,
+      "sample_time": 1.0,
+      "interval": 0.0,
+      "status": "configured"
+    },
+    {
+      "partition": 2,
+      "name": "Band 2",
+      "start_freq": 120.0,
+      "end_freq": 122.0,
+      "mode": "auto",
+      "monitor_points": [],
+      "total_time": 5.0,
+      "sample_time": 1.0,
+      "interval": 0.0,
+      "status": "configured"
+    },
+    {
+      "partition": 3,
+      "name": "Band 3",
+      "start_freq": 122.0,
+      "end_freq": 124.0,
+      "mode": "auto",
+      "monitor_points": [],
+      "total_time": 5.0,
+      "sample_time": 1.0,
+      "interval": 0.0,
+      "status": "configured"
+    },
+    {
+      "partition": 4,
+      "name": "Band 4",
+      "start_freq": 124.0,
+      "end_freq": 126.0,
+      "mode": "auto",
+      "monitor_points": [],
+      "total_time": 5.0,
+      "sample_time": 1.0,
+      "interval": 0.0,
+      "status": "configured"
+    },
+    {
+      "partition": 5,
+      "name": "Band 5",
+      "start_freq": 126.0,
+      "end_freq": 128.0,
+      "mode": "auto",
+      "monitor_points": [],
+      "total_time": 5.0,
+      "sample_time": 1.0,
+      "interval": 0.0,
+      "status": "configured"
+    },
+    {
+      "partition": 6,
+      "name": "Band 6",
+      "start_freq": 128.0,
+      "end_freq": 130.0,
+      "mode": "auto",
+      "monitor_points": [],
+      "total_time": 5.0,
+      "sample_time": 1.0,
+      "interval": 0.0,
+      "status": "configured"
+    },
+    {
+      "partition": 7,
+      "name": "Band 7",
+      "start_freq": 130.0,
+      "end_freq": 132.0,
+      "mode": "auto",
+      "monitor_points": [],
+      "total_time": 5.0,
+      "sample_time": 1.0,
+      "interval": 0.0,
+      "status": "configured"
+    },
+    {
+      "partition": 8,
+      "name": "Band 8",
+      "start_freq": 132.0,
+      "end_freq": 134.0,
+      "mode": "auto",
+      "monitor_points": [],
+      "total_time": 5.0,
+      "sample_time": 1.0,
+      "interval": 0.0,
+      "status": "configured"
+    },
+    {
+      "partition": 9,
+      "name": "Band 9",
+      "start_freq": 134.0,
+      "end_freq": 136.0,
+      "mode": "auto",
+      "monitor_points": [],
+      "total_time": 5.0,
+      "sample_time": 1.0,
+      "interval": 0.0,
+      "status": "configured"
+    }
+  ]
+}

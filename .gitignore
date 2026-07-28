@@ -1,0 +1,61 @@
+# Editor and Python caches
+.vscode/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.mypy_cache/
+**/.dist/
+**/.venv/
+
+# VHF runtime data
+**/logs/
+**/run/
+**/iq_output/
+**/alarm_artifacts/
+**/alarm_artifacts_backup*/
+**/alarm_archive/
+**/auto_multi_am_output/
+**/mode_switch_backups/
+**/demo_alarm_pattern_backup*/
+**/*.iq
+**/*.iq.part
+**/*.wav
+**/*.log
+**/capture_log.csv
+**/multi_am_pipeline_results.csv
+**/iq_detected_freqs.csv
+**/unknown_detected_freqs.csv
+**/yamnet_alarm_results.csv
+**/yamnet_window_results.csv
+**/cross_iq_alarm_results.csv
+**/local_alarm_events.jsonl
+
+# Local backups and temporary test output
+**/*.bak
+**/*.bak_*
+**/*.bak-*
+**/* copy.py
+**/* copy 2.py
+**/_tmp*
+**/*_backup_*/
+**/*_snapshot_*/
+_*/
+*.zip
+control_server_remote.log
+_path_debug.txt
+_short_path_debug.txt
+_worker_response*.txt
+
+# Unrelated or historical workspace projects
+VHF/
+project_all/
+universal_iq_analyzer/
+orangepi_iq_bench/
+orangepi_vhf_fast_project_*/
+orangepi_vhf_remote_snapshot_*/
+vhf_local_iq_test_*/
+vhf_realtime_version_backup_*/
+VHF_GPT*/
+VHF_稳定版本*/
+VHF_统一总控台_干净项目/
+VHF_统一总控台_强制解调窗口版_*/
