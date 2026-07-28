@@ -24,6 +24,8 @@ my_code/
 │  └─ orangepi_control_urls.py            香橙派地址配置
 ├─ VHF-报警iq图/
 │  └─ main.py                     报警 IQ 时频图/频谱图查看器
+├─ VHF系统_PPT制作提纲_20260727.md  系统介绍与答辩材料提纲
+├─ diagnose_orangepi_status.py     本地后端状态构建诊断
 ├─ requirements-windows.txt
 ├─ setup_windows.bat
 └─ run_windows_gui.bat
